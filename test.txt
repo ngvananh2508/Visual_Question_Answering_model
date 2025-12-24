@@ -1,0 +1,2 @@
+COCO_val2014_000000393225.jpg#0	Is this a creamy soup ? no
+COCO_val2014_000000393243.jpg#0	Is this person wearing a tie ? no
